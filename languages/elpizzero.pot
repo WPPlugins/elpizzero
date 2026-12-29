@@ -1,0 +1,331 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 12:24+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/class-elpizzero-admin.php:35 includes/class-elpizzero-admin.php:36
+msgid "Menu and orders"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:63
+msgid "Settings"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:73
+msgid ""
+"Our menu, orders and reservations work with elpizzero. When you open the "
+"menu, your browser connects to elpizzero, which receives your IP address, "
+"your browser details and the name of this website. The menu counts the "
+"visit, and stores a session cookie and some data in your browser so that "
+"ordering works. The details you enter to order or book are processed by "
+"elpizzero on our behalf. If you pay by card, our payment provider processes "
+"the payment."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:98
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:204
+msgid "The one each customer uses"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:233
+msgid "Menu found. Your button is ready."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:234
+msgid "Menu found. One step is left: allow this website."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:235
+msgid "We could not find that menu. Check the name or the address."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:236
+msgid ""
+"That is not a menu address. Example: https://elpizzero.com/r/my-restaurant/"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:237
+msgid "The menu did not answer. Nothing has changed; try again in a moment."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:238
+msgid "Saved."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:239
+msgid "Menu removed from this website. Your elpizzero account has not changed."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:269
+msgid "Your menu and orders on this website"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:271
+msgid ""
+"Your customers order without leaving your page. Orders arrive in your "
+"elpizzero account, not in WordPress."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:274
+msgid "1. Your menu"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:277
+msgid "No account yet?"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:278
+msgid "Create a free account (opens in a new tab)"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:283
+msgid "Name or address of your menu"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:285
+msgid "Check"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:287
+msgid ""
+"When you press “Check”, this website asks elpizzero.com (or your own menu "
+"domain) for that page. Before that, it does not connect to anything."
+msgstr ""
+
+#. translators: %s: name of the restaurant.
+#: includes/class-elpizzero-admin.php:295
+#, php-format
+msgid "Connected menu: %s"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:302
+msgid "Remove the menu from this website"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:309
+msgid "2. Allow this website"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:311
+msgid "Done: your menu opens on top of your page."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:313
+msgid ""
+"This website does not use https, so the menu cannot open on top of your "
+"page. The button works, but opens the menu in a new tab. Ask your hosting "
+"provider for a certificate."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:315
+msgid ""
+"This stops other people from putting your menu on their website. Until you "
+"do it, the button opens the menu in a new tab."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:317
+msgid "Open your elpizzero dashboard (new tab)"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:318
+msgid "Go to “Your website” and open “Already have your own website?”."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:320
+msgid ""
+"Write this address and save. If another website was there, this one replaces "
+"it:"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:323
+msgid "Come back here and press “Check” again."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:330
+msgid "3. Your button"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:334
+msgid "Text to order"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:335
+#: includes/class-elpizzero-button.php:119 blocks/order-button/index.js:24
+#: blocks/order-button/index.js:42
+msgid "Order"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:338
+msgid "Text to book"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:339
+#: includes/class-elpizzero-button.php:119 blocks/order-button/index.js:27
+#: blocks/order-button/index.js:43
+msgid "Book a table"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:342
+msgid "Color"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:346
+msgid "Menu language"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:353
+msgid "Choose one only if it is turned on in your menu."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:357
+msgid "Floating button"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:360
+msgid "No, I will place it myself"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:361
+msgid "On every page, only on phones"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:362
+msgid "On every page"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:365
+msgid "Also show “Book a table”"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:367
+msgid "Reservations need an elpizzero plan that includes them."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:371
+msgid "Save"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:374
+msgid "This is how it looks"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:376
+msgid "See my website"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:378
+msgid "Place it where you want"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:380
+msgid "In the editor, add the block “Order button (elpizzero)”."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:381
+msgid "Or paste a shortcode:"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:386
+msgid ""
+"The restaurant is the seller and issues its own receipts and invoices. "
+"elpizzero only provides the software."
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:387
+msgid "Terms"
+msgstr ""
+
+#: includes/class-elpizzero-admin.php:388
+msgid "Privacy"
+msgstr ""
+
+#: includes/class-elpizzero-button.php:33
+msgid "Close"
+msgstr ""
+
+#: includes/class-elpizzero-button.php:34
+msgid "Loading the menu…"
+msgstr ""
+
+#: includes/class-elpizzero-button.php:35
+msgid "Menu not showing? Open it in a new tab"
+msgstr ""
+
+#: includes/class-elpizzero-button.php:96
+msgid ""
+"Only you can see this: add your menu in “Menu and orders” to show the button."
+msgstr ""
+
+#: blocks/order-button/index.js:37
+msgid "Button"
+msgstr ""
+
+#: blocks/order-button/index.js:39
+msgid "What it does"
+msgstr ""
+
+#: blocks/order-button/index.js:44
+msgid "Both buttons"
+msgstr ""
+
+#: blocks/order-button/index.js:51
+msgid "Text"
+msgstr ""
+
+#: blocks/order-button/index.js:52
+msgid "Leave it empty to use the text in “Menu and orders”."
+msgstr ""
+
+#: blocks/order-button/index.js:58
+msgid "Color and menu are in “Menu and orders”, in the WordPress sidebar."
+msgstr ""
+
+#: elpizzero.php
+msgid "elpizzero – Restaurant Menu and Online Ordering"
+msgstr ""
+
+#: elpizzero.php
+msgid "Add your restaurant menu to your website and take pickup or delivery orders with no commission per order."
+msgstr ""
+
+#: blocks/order-button/block.json
+msgctxt "block title"
+msgid "Order button (elpizzero)"
+msgstr ""
+
+#: blocks/order-button/block.json
+msgctxt "block description"
+msgid "A button that opens your restaurant menu to order or book a table."
+msgstr ""
+
+#: blocks/order-button/block.json
+msgctxt "block keyword"
+msgid "restaurant"
+msgstr ""
+
+#: blocks/order-button/block.json
+msgctxt "block keyword"
+msgid "menu"
+msgstr ""
+
+#: blocks/order-button/block.json
+msgctxt "block keyword"
+msgid "order"
+msgstr ""

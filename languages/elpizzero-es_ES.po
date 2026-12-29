@@ -1,0 +1,224 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: elpizzero 1.0.0\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Menu and orders"
+msgstr "Carta y pedidos"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Our menu, orders and reservations work with elpizzero. When you open the menu, your browser connects to elpizzero, which receives your IP address, your browser details and the name of this website. The menu counts the visit, and stores a session cookie and some data in your browser so that ordering works. The details you enter to order or book are processed by elpizzero on our behalf. If you pay by card, our payment provider processes the payment."
+msgstr "Nuestra carta, los pedidos y las reservas funcionan con elpizzero. Al abrir la carta, tu navegador se conecta con elpizzero, que recibe tu dirección IP, los datos de tu navegador y el nombre de esta web. La carta cuenta la visita y guarda en tu navegador una cookie de sesión y algún dato para que el pedido funcione. Los datos que escribas para pedir o reservar los trata elpizzero por encargo nuestro. Si pagas con tarjeta, el pago lo gestiona nuestro proveedor de pago."
+
+msgid "You do not have permission to do this."
+msgstr "No tienes permiso para hacer esto."
+
+msgid "The one each customer uses"
+msgstr "El de cada cliente"
+
+msgid "Menu found. Your button is ready."
+msgstr "Carta encontrada. Tu botón ya está listo."
+
+msgid "Menu found. One step is left: allow this website."
+msgstr "Carta encontrada. Falta un paso: dar permiso a esta web."
+
+msgid "We could not find that menu. Check the name or the address."
+msgstr "No encontramos esa carta. Revisa el nombre o la dirección."
+
+msgid "That is not a menu address. Example: https://elpizzero.com/r/my-restaurant/"
+msgstr "Esa no es la dirección de una carta. Ejemplo: https://elpizzero.com/r/mi-restaurante/"
+
+msgid "The menu did not answer. Nothing has changed; try again in a moment."
+msgstr "La carta no ha respondido. No se ha cambiado nada; prueba otra vez en un momento."
+
+msgid "Saved."
+msgstr "Guardado."
+
+msgid "Menu removed from this website. Your elpizzero account has not changed."
+msgstr "Carta quitada de esta web. Tu cuenta de elpizzero sigue igual."
+
+msgid "Your menu and orders on this website"
+msgstr "Tu carta y tus pedidos en esta web"
+
+msgid "Your customers order without leaving your page. Orders arrive in your elpizzero account, not in WordPress."
+msgstr "Tus clientes piden sin salir de tu página. Los pedidos llegan a tu cuenta de elpizzero, no a WordPress."
+
+msgid "1. Your menu"
+msgstr "1. Tu carta"
+
+msgid "No account yet?"
+msgstr "¿Aún no tienes cuenta?"
+
+msgid "Create a free account (opens in a new tab)"
+msgstr "Crear cuenta gratis (se abre en otra pestaña)"
+
+msgid "Name or address of your menu"
+msgstr "Nombre o dirección de tu carta"
+
+msgid "Check"
+msgstr "Comprobar"
+
+msgid "When you press “Check”, this website asks elpizzero.com (or your own menu domain) for that page. Before that, it does not connect to anything."
+msgstr "Al pulsar «Comprobar», esta web pide esa página a elpizzero.com (o al dominio propio de tu carta). Hasta entonces no se conecta con nadie."
+
+#, php-format
+msgid "Connected menu: %s"
+msgstr "Carta conectada: %s"
+
+msgid "Remove the menu from this website"
+msgstr "Quitar la carta de esta web"
+
+msgid "2. Allow this website"
+msgstr "2. Da permiso a esta web"
+
+msgid "Done: your menu opens on top of your page."
+msgstr "Hecho: tu carta se abre encima de tu página."
+
+msgid "This website does not use https, so the menu cannot open on top of your page. The button works, but opens the menu in a new tab. Ask your hosting provider for a certificate."
+msgstr "Esta web no usa https y por eso la carta no puede abrirse encima de tu página. El botón funciona, pero la abre en otra pestaña. Pide un certificado a tu proveedor de alojamiento."
+
+msgid "This stops other people from putting your menu on their website. Until you do it, the button opens the menu in a new tab."
+msgstr "Así nadie puede poner tu carta en otra web. Hasta que lo hagas, el botón abre la carta en otra pestaña."
+
+msgid "Open your elpizzero dashboard (new tab)"
+msgstr "Abre tu panel de elpizzero (otra pestaña)"
+
+msgid "Go to “Your website” and open “Already have your own website?”."
+msgstr "Entra en «Tu web» y abre «¿Ya tienes tu propia web?»."
+
+msgid "Write this address and save. If another website was there, this one replaces it:"
+msgstr "Escribe esta dirección y guarda. Si había otra web puesta, esta la sustituye:"
+
+msgid "Come back here and press “Check” again."
+msgstr "Vuelve aquí y pulsa «Comprobar» otra vez."
+
+msgid "3. Your button"
+msgstr "3. Tu botón"
+
+msgid "Text to order"
+msgstr "Texto para pedir"
+
+msgid "Order"
+msgstr "Pedir"
+
+msgid "Text to book"
+msgstr "Texto para reservar"
+
+msgid "Book a table"
+msgstr "Reservar"
+
+msgid "Color"
+msgstr "Color"
+
+msgid "Menu language"
+msgstr "Idioma de la carta"
+
+msgid "Choose one only if it is turned on in your menu."
+msgstr "Elige uno solo si lo tienes activado en tu carta."
+
+msgid "Floating button"
+msgstr "Botón fijo"
+
+msgid "No, I will place it myself"
+msgstr "No, lo pongo yo donde quiera"
+
+msgid "On every page, only on phones"
+msgstr "En todas las páginas, solo en el móvil"
+
+msgid "On every page"
+msgstr "En todas las páginas"
+
+msgid "Also show “Book a table”"
+msgstr "Mostrar también «Reservar»"
+
+msgid "Reservations need an elpizzero plan that includes them."
+msgstr "Para las reservas hace falta un plan de elpizzero que las incluya."
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "This is how it looks"
+msgstr "Así se ve"
+
+msgid "See my website"
+msgstr "Ver mi web"
+
+msgid "Place it where you want"
+msgstr "Ponlo donde quieras"
+
+msgid "In the editor, add the block “Order button (elpizzero)”."
+msgstr "En el editor, añade el bloque «Botón para pedir (elpizzero)»."
+
+msgid "Or paste a shortcode:"
+msgstr "O pega un código corto:"
+
+msgid "The restaurant is the seller and issues its own receipts and invoices. elpizzero only provides the software."
+msgstr "El restaurante es quien vende y expide sus tickets y facturas. elpizzero solo pone el programa."
+
+msgid "Terms"
+msgstr "Condiciones"
+
+msgid "Privacy"
+msgstr "Privacidad"
+
+msgid "Close"
+msgstr "Cerrar"
+
+msgid "Loading the menu…"
+msgstr "Cargando la carta…"
+
+msgid "Menu not showing? Open it in a new tab"
+msgstr "¿No se ve la carta? Ábrela en otra pestaña"
+
+msgid "Only you can see this: add your menu in “Menu and orders” to show the button."
+msgstr "Esto solo lo ves tú: pon tu carta en «Carta y pedidos» para que salga el botón."
+
+msgid "Button"
+msgstr "Botón"
+
+msgid "What it does"
+msgstr "Qué hace"
+
+msgid "Both buttons"
+msgstr "Los dos botones"
+
+msgid "Text"
+msgstr "Texto"
+
+msgid "Leave it empty to use the text in “Menu and orders”."
+msgstr "Déjalo vacío para usar el texto de «Carta y pedidos»."
+
+msgid "Color and menu are in “Menu and orders”, in the WordPress sidebar."
+msgstr "El color y la carta se cambian en «Carta y pedidos», en el menú lateral de WordPress."
+
+msgid "elpizzero – Restaurant Menu and Online Ordering"
+msgstr "elpizzero: carta y pedidos online para restaurantes"
+
+msgid "Add your restaurant menu to your website and take pickup or delivery orders with no commission per order."
+msgstr "Pon la carta de tu restaurante en tu web y recibe pedidos para recoger o a domicilio, sin comisión por pedido."
+
+msgctxt "block title"
+msgid "Order button (elpizzero)"
+msgstr "Botón para pedir (elpizzero)"
+
+msgctxt "block description"
+msgid "A button that opens your restaurant menu to order or book a table."
+msgstr "Un botón que abre la carta de tu restaurante para pedir o reservar."
+
+msgctxt "block keyword"
+msgid "restaurant"
+msgstr "restaurante"
+
+msgctxt "block keyword"
+msgid "menu"
+msgstr "carta"
+
+msgctxt "block keyword"
+msgid "order"
+msgstr "pedir"

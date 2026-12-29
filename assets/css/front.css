@@ -1,0 +1,139 @@
+.elpizzero-buttons {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin: 5px 0;
+}
+
+.elpizzero-button,
+.elpizzero-button:hover,
+.elpizzero-button:visited {
+	display: inline-block;
+	padding: 0.8em 1.4em;
+	border-radius: 8px;
+	font-weight: 700;
+	line-height: 1.2;
+	text-align: center;
+	text-decoration: none;
+}
+
+.elpizzero-button:hover {
+	filter: brightness(0.92);
+}
+
+.elpizzero-button:focus-visible {
+	outline: 3px solid currentcolor;
+	outline-offset: -6px;
+}
+
+.elpizzero-floating {
+	position: fixed;
+	z-index: 9990;
+	right: 16px;
+	bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+	max-width: calc(100vw - 32px);
+}
+
+.elpizzero-floating .elpizzero-button {
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Room at the end of the page, so the floating button never covers the last lines. */
+body:has(> .elpizzero-floating) {
+	padding-bottom: 88px;
+}
+
+@media (min-width: 783px) {
+	.elpizzero-floating-mobile {
+		display: none;
+	}
+
+	body:has(> .elpizzero-floating-mobile) {
+		padding-bottom: 0;
+	}
+}
+
+.elpizzero-window {
+	width: min(1100px, 96vw);
+	max-width: none;
+	height: 94vh;
+	height: 94dvh;
+	max-height: none;
+	margin: auto;
+	padding: 0;
+	overflow: hidden;
+	border: 0;
+	border-radius: 12px;
+	background: #fff;
+	color: #1d2327;
+}
+
+.elpizzero-window::backdrop {
+	background: rgba(0, 0, 0, 0.6);
+}
+
+.elpizzero-window iframe {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+
+.elpizzero-window [hidden] {
+	display: none !important;
+}
+
+.elpizzero-status {
+	position: absolute;
+	z-index: 2;
+	right: 0;
+	left: 0;
+	top: 20%;
+	margin: 0;
+	padding: 16px;
+	text-align: center;
+}
+
+.elpizzero-status a {
+	display: inline-block;
+	padding: 12px 16px;
+	border: 1px solid currentcolor;
+	border-radius: 8px;
+	background: #fff;
+	color: #1d2327;
+}
+
+.elpizzero-close {
+	position: absolute;
+	z-index: 3;
+	top: 8px;
+	right: 8px;
+	width: 44px;
+	height: 44px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: #1d2327;
+	color: #fff;
+	font: 700 24px/44px sans-serif;
+	cursor: pointer;
+}
+
+.elpizzero-close:focus-visible {
+	outline: 3px solid #fff;
+	outline-offset: -6px;
+}
+
+.elpizzero-open {
+	overflow: hidden;
+}
+
+@media (max-width: 640px) {
+	.elpizzero-window {
+		width: 100vw;
+		height: 100vh;
+		height: 100dvh;
+		border-radius: 0;
+	}
+}

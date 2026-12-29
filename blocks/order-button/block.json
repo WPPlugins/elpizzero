@@ -1,0 +1,19 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "elpizzero/order-button",
+	"version": "1.0.0",
+	"title": "Order button (elpizzero)",
+	"category": "widgets",
+	"icon": "food",
+	"description": "A button that opens your restaurant menu to order or book a table.",
+	"keywords": [ "restaurant", "menu", "order" ],
+	"textdomain": "elpizzero",
+	"attributes": {
+		"action": { "type": "string", "enum": [ "order", "reserve", "both" ], "default": "order" },
+		"text": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "left", "center", "right" ], "spacing": { "margin": true, "padding": true } },
+	"editorScript": "file:./index.js",
+	"style": "elpizzero-front"
+}
